@@ -24,7 +24,7 @@
     "try_again": "Riprova"
   },
   "Experience": {
-    "achievements": "{count, plural, one {# risultato} other {# risultati}}",
+    "achievements": "{count, plural, one {# traguardo} other {# traguardi}}",
     "duration": "{years, plural, =0 {} one {# anno} other {# anni}} {months, plural, =0 {} one {# mese} other {# mesi}}",
     "present": "oggi",
     "title": "Esperienze"
