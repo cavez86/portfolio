@@ -51,7 +51,8 @@ const ExperienceSection = async () => {
                   <details className="group mt-4">
                     <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-sm font-bold text-primary hover:underline [&::-webkit-details-marker]:hidden">
                       <ChevronRight aria-hidden className="size-4 group-open:rotate-90" />
-                      {t('achievements', { count: achievements.length })}
+                      <span className="group-open:hidden">{t('show_more')}</span>
+                      <span className="hidden group-open:inline">{t('show_less')}</span>
                     </summary>
                     <ul className="mt-5 flex flex-col gap-5 border-l-2 border-border pl-5">
                       {achievements.map((achievement) => (
