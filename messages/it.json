@@ -24,9 +24,10 @@
     "try_again": "Riprova"
   },
   "Experience": {
-    "achievements": "{count, plural, one {# traguardo} other {# traguardi}}",
     "duration": "{years, plural, =0 {} one {# anno} other {# anni}} {months, plural, =0 {} one {# mese} other {# mesi}}",
     "present": "oggi",
+    "show_less": "Mostra meno",
+    "show_more": "Mostra di più",
     "title": "Esperienze"
   },
   "Footer": {

@@ -24,9 +24,10 @@
     "try_again": "Try again"
   },
   "Experience": {
-    "achievements": "{count, plural, one {# achievement} other {# achievements}}",
     "duration": "{years, plural, =0 {} one {# yr} other {# yrs}} {months, plural, =0 {} one {# mo} other {# mos}}",
     "present": "present",
+    "show_less": "Show less",
+    "show_more": "Show more",
     "title": "Experience"
   },
   "Footer": {
